@@ -1,0 +1,9 @@
+<main>
+  <article *ngIf="!loggedIn">
+    <button (click)="login()">Entrar</button>
+  </article>
+  <article *ngIf="loggedIn">
+    <p>Bienvenido, usuario!</p>
+    <button (click)="logout()">Salir</button>
+  </article>
+</main>
